@@ -1,0 +1,6 @@
+{
+  "name": "Playful Pac-Adventure",
+  "description": "A fun and interactive Pac-Man style game with bright colors and playful animations, designed for kids and the young at heart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
